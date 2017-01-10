@@ -2,7 +2,7 @@ This manual relates to the correct structure for Subrion templates, plugins, pac
 
 ## Common Info
 
-###. Extension Name & Description
+### Extension Name & Description
 
 Extension name should be lowercase alphanumeric. You can also use underscore when needed, but it's recommended to avoid it. Please note, folder name *MUST BE* similar to the extension name in install.xml file.
 
