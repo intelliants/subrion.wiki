@@ -1,4 +1,4 @@
-Please review the coding standards we use while developing Subrion CMS. If you decide to release custom addons for the software we ask you to follow our coding conventions. Thanks.
+> Please review the coding standards we use while developing Subrion CMS. If you decide to release custom addons for the software we ask you to follow our coding conventions. Thanks.
 
 All the new code must be **E_STRICT-compatible**. This means that it must not produce any warnings or errors when PHP error reporting level is set to **E_STRICT**.
 
