@@ -9,6 +9,7 @@
 **Development**  
 &nbsp;&nbsp;[[Coding Standards|Coding-Standards]]  
 &nbsp;&nbsp;[[Naming Conventions|Naming-Conventions]]  
+&nbsp;&nbsp;[[Debug mode|Debug-mode]]  
 
 **[[Extensions|Extensions]]**
 
