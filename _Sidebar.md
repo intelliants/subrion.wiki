@@ -1,7 +1,15 @@
 **[[Home|Home]]**
 
+**Quickstart**  
+&nbsp;&nbsp;Installation  
+&nbsp;&nbsp;Adding plugins  
+&nbsp;&nbsp;Changing front-end template  
+&nbsp;&nbsp;Creating content
+
 **Development**  
-  [[Coding Standards|Coding-Standards]]  
-  [[Naming Conventions|Naming-Conventions]]  
+&nbsp;&nbsp;[[Coding Standards|Coding-Standards]]  
+&nbsp;&nbsp;[[Naming Conventions|Naming-Conventions]]  
 
 **[[Extensions|Extensions]]**
+
+**Tutorials**
