@@ -13,4 +13,5 @@
 
 **[[Extensions|Extensions]]**
 
-**Tutorials**
+**Tutorials**  
+&nbsp;&nbsp;[[Install plugin|Install-plugin]]  
