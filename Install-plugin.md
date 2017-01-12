@@ -8,8 +8,6 @@ There are several steps you need to perform to install any plugin:
 4. change the Mode (at top right) from `Local` to `Remote`
 5. choose the needed plugin and click on `Install` button (download icon at right)
 
-!plugin_1.png!
-
 You can also install any plugin for the Subrion CMS via **Local plugins installation** method.
 
 #### Upload files 
