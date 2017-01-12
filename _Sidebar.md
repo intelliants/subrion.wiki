@@ -15,3 +15,4 @@
 
 **Tutorials**  
 &nbsp;&nbsp;[[Install plugin|Install-plugin]]  
+&nbsp;&nbsp;[[Install template|Install-template]]  
