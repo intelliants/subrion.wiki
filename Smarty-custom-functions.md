@@ -2,6 +2,7 @@ Here are some custom smarty functions that are used in the Subrion CMS smarty te
 
 * [`{ia_add_js}`](#ia_add_js) - add javascript code
 * [`{ia_print_js}`](#ia_print_js) - add javascript file
+* [`{ia_print_css}`](#ia_print_css) -add css file
 * [`{printImage}`](#printimage) - insert image
 
 ## {ia_add_js}
@@ -109,4 +110,28 @@ To make it open a full image on click in a pop-up frame add `rel="ia_lightbox"` 
 <a href="{printImage imgfile=$image_path type='full' url=true title=$image_title}" rel="ia_lightbox[{$image_title}]">
 	{printImage imgfile=$image_path title=$image_title}
 </a>
+```
+
+## {ia_print_css}
+
+To include css file into template's code {ia_print_css} function is used.
+
+```smarty
+{ia_print_css files="style,_IA_URL_plugins/newplugin/templates/common/css/newstyle"}
+```
+
+`files` parameter is used to specify one or multiple css files to be included. 
+
+The file names use [root]/templates/active_template/css/ path by default and should be input without `.css` extension. 
+E.g. the code below will include [root]/templates/active_template/css/newstyle.css file:
+
+```smarty
+{ia_print_css files="newstyle"}
+```
+
+If you need to specify a custom path `_IA_URL_` prefix is used (`_IA_URL_` will be replaced with [root]).
+E.g. the code below will include [root]/packages/newpackage/templates/common/css/newstyle.css:
+
+```smarty
+{ia_print_css files="_IA_URL_packages/newpackage/templates/common/css/newstyle"}
 ```
