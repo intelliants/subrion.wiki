@@ -1,5 +1,8 @@
-Subrion CMS utilizes Smarty template engine. Smarty ideally fits for separating application logic and presentation.  
+Subrion CMS utilizes Smarty template engine. Smarty ideally fits for separating application logic and presentation.
+
 Subrion templates are based on overrides. You can find all templates that are used on front-end in this folder: `[root]/templates/common`
+
+The best way to get started with template is to check default Subrion template **Kickstart** here: https://github.com/intelliants/subrion-template-kickstart
 
 ## Naming conventions
 
@@ -23,3 +26,7 @@ Template file names should only contain Latin letters, digits, and dash. You sho
 
 :white_check_mark: *Correct:*
 `view-account.tpl`
+
+## Template structure
+
+The main file for the template is `layout.tpl` file. 
