@@ -1,6 +1,6 @@
 Here are some custom smarty functions that are used in the Subrion CMS smarty templates.
 
-* `{ia_add_js}` - add javascript code
+* `[[{ia_add_js}|ia_add_js]]` - add javascript code
 * `{ia_print_js}` - add javascript file
 * `{printImage}` - insert image
 
