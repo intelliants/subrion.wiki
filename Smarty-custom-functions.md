@@ -1,5 +1,9 @@
 Here are some custom smarty functions that are used in the Subrion CMS smarty templates.
 
+* `{ia_add_js}` - add javascript code
+* `{ia_print_js}` - add javascript file
+* `{printImage}` - insert image
+
 ## {ia_add_js}
 To include js code into template's code `{ia_add_js}` function is used.
 
@@ -57,4 +61,51 @@ If you need to print a custom javascript file that's placed in a current templat
 
 ```smarty
 {ia_print_js files="_IA_TPL_apps"}
+```
+
+## {printImage}
+
+When any image is uploaded to Subrion CMS, the script creates 3 files:
+
+* Source image with name **source_**filename (original image)
+* Processed full image (dimensions are specified in field configuration for each item)
+* Processed thumbnail (dimensions are specified in field configuration for each item)
+
+and stores them in the **[root]/uploads/** folder
+
+To print these images use the following syntax:
+
+```smarty
+{printImage imgfile=$image_path width='180' height='180' title=$image_title type='full' class='img-circle'}
+```
+
+Attributes description:
+
+* `imgfile` - path to image. If a file is located in [root]/uploads/icons/myimage.jpg the `imgfile` should be without [root]/uploads/ as following: uploads/icons/myimage.jpg
+* `width` parameter is used to specify a width of the printed image. *Omit this attribute if you want an image to have original size.*
+* `height` parameter is used to specify a height of the printed image. *Omit this attribute if you want an image to have original size.*
+* `title` parameter is used to specify `title` and `alt` (if not set) attributes of the printed image.
+* `alt` parameter is used to specify `alt` attribute despite of `title` setting. May be ignored.
+* `type` - sets image source. Can be `full` (prints processed full image) or `source` (prints full non-processed image). Without this attribute, thumbnail image will be printed. 
+
+If you want the function to print just an image's URL set pararmeter `url` to `true`:
+
+```smarty
+<a href="{printImage imgfile=$image_path type='full' url=true title=$image_title}">Click to see the image</a>
+```
+
+Usually we use a combination of the same function to print a clickable picture's thumbnail. On click a full image is open:
+ 
+```smarty
+<a href="{printImage imgfile=$image_path type='full' url=true title=$image_title}">
+	{printImage imgfile=$image_path alt=$image_title}
+</a>
+```
+
+To make it open a full image on click in a pop-up frame add `rel="ia_lightbox"` attribute to the `a` tag:
+
+```smarty
+<a href="{printImage imgfile=$image_path type='full' url=true title=$image_title}" rel="ia_lightbox[{$image_title}]">
+	{printImage imgfile=$image_path title=$image_title}
+</a>
 ```
