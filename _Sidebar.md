@@ -11,6 +11,7 @@
 &nbsp;&nbsp;[[Naming Conventions|Naming-Conventions]]  
 &nbsp;&nbsp;[[Debug mode|Debug-mode]]  
 &nbsp;&nbsp;[[Smarty custom functions|Smarty-custom-functions]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[{ia_add_media}|Smarty-custom-functions#ia_add_media]]
 
 **[[Extensions|Extensions]]**
 
