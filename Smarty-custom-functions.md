@@ -1,9 +1,120 @@
 Here are some custom smarty functions that are used in the Subrion CMS smarty templates.
 
+* [`{ia_add_media}`](#ia_add_media) - add javascript and css files
 * [`{ia_add_js}`](#ia_add_js) - add javascript code
 * [`{ia_print_js}`](#ia_print_js) - add javascript file
 * [`{ia_print_css}`](#ia_print_css) -add css file
 * [`{printImage}`](#printimage) - insert image
+
+## {ia_add_media}
+
+To include a set of js and css files into template's code.
+
+```smarty
+{ia_add_media files='jquery, bootstrap, css:style, js:intelli/intelli.accordion'}
+```
+
+`files` parameter is used to specify one or multiple files to be included. The inputs should be separated with commas if multiple files are included.
+
+Format to use:
+```
+file_type:file_name
+```
+
+**file_type** - `js` and `css` types are available.  
+**file_name** 
+For js files: the file names use [root]/js/ path by default and should be input without `.js` extension. 
+For css files: the file names use [root]/templates/active_template/css/ path by default and should be input without `.css` extension.
+
+E.g. the code below includes _@subrion_folder/js/intelli/intelli.new.js_ and _@subrion_folder/templates/@active_template/css/newstyle.css_ :
+<pre>
+{ia_add_media files="js:intelli/intelli.new, css:newstyle"}
+</pre>
+
+If you need to specify a custom path '_IA_URL_' prefix is used ('_IA_URL_' will be replaced with _@subrion_folder_).
+E.g. the code below will include _@subrion_folder/packages/newpackage/js/newfile.js_
+
+<pre>
+{ia_add_media files="js:_IA_URL_packages/newpackage/js/newfile"}
+</pre>
+
+h2. Reserved inputs
+
+Some files inputs are reserved for including different sets of js and css files:
+
+*Subrion* default library
+
+includes files:
+_@subrion_folder/js/intelli/intelli.js_
+_@subrion_folder/tmp/cache/intelli.config.js_
+
+on the front-end: 
+_@subrion_folder/js/utils/sessvars.js_
+_@subrion_folder/js/intelli/intelli.minmax.js_
+_@subrion_folder/js/intelli/intelli.common.js_
+_@subrion_folder/js/frontend/footer.js_
+
+in admin area:
+_@subrion_folder/js/intelli/intelli.admin.js_
+
+<pre>
+{ia_add_media files='subrion'}
+</pre>
+
+*jQuery* library
+
+includes files:
+_@subrion_folder/js/jquery/jquery.js_
+_@subrion_folder/js/jquery/plugins/jquery.numeric.js_
+
+<pre>
+{ia_add_media files='jquery'}
+</pre>
+
+
+*Twitter Bootstrap* library
+
+includes files:
+_@subrion_folder/js/bootstrap/js/bootstrap.min.js_
+_@subrion_folder/js/bootstrap/css/bootstrap-awesome.min.css_
+_@subrion_folder/js/bootstrap/css/font-awesome.css_
+<pre>
+{ia_add_media files='jquery'}
+</pre>
+
+*Autocomplete* library
+
+includes files:
+_@subrion_folder/js/jquery/plugins/autocomplete/jquery.autocomplete.js_
+_@subrion_folder/js/jquery/plugins/autocomplete/jquery.autocomplete.css_
+
+<pre>
+{ia_add_media files='autocomplete'}
+</pre>
+
+*JsTree* library
+
+includes files:
+_@subrion_folder/js/jquery/plugins/jstree/jquery.jstree.js_
+_@subrion_folder/js/jquery/plugins/jstree/themes/default/style.css_
+
+<pre>
+{ia_add_media files='jstree'}
+</pre>
+
+*Grid* library
+
+includes files:
+_@subrion_folder/js/intelli/intelli.gmodel.js_
+_@subrion_folder/js/intelli/intelli.grid.js_
+_@subrion_folder/js/ext/plugins/bettercombobox/betterComboBox.js_
+
+includes library:
+_Ext3 library_
+
+<pre>
+{ia_add_media files='grid'}
+</pre>
 
 ## {ia_add_js}
 To include js code into template's code `{ia_add_js}` function is used.
@@ -64,6 +175,30 @@ If you need to print a custom javascript file that's placed in a current templat
 {ia_print_js files="_IA_TPL_apps"}
 ```
 
+## {ia_print_css}
+
+To include css file into template's code {ia_print_css} function is used.
+
+```smarty
+{ia_print_css files="style,_IA_URL_plugins/newplugin/templates/common/css/newstyle"}
+```
+
+`files` parameter is used to specify one or multiple css files to be included. 
+
+The file names use [root]/templates/active_template/css/ path by default and should be input without `.css` extension. 
+E.g. the code below will include [root]/templates/active_template/css/newstyle.css file:
+
+```smarty
+{ia_print_css files="newstyle"}
+```
+
+If you need to specify a custom path `_IA_URL_` prefix is used (`_IA_URL_` will be replaced with [root]).
+E.g. the code below will include [root]/packages/newpackage/templates/common/css/newstyle.css:
+
+```smarty
+{ia_print_css files="_IA_URL_packages/newpackage/templates/common/css/newstyle"}
+```
+
 ## {printImage}
 
 When any image is uploaded to Subrion CMS, the script creates 3 files:
@@ -110,28 +245,4 @@ To make it open a full image on click in a pop-up frame add `rel="ia_lightbox"` 
 <a href="{printImage imgfile=$image_path type='full' url=true title=$image_title}" rel="ia_lightbox[{$image_title}]">
 	{printImage imgfile=$image_path title=$image_title}
 </a>
-```
-
-## {ia_print_css}
-
-To include css file into template's code {ia_print_css} function is used.
-
-```smarty
-{ia_print_css files="style,_IA_URL_plugins/newplugin/templates/common/css/newstyle"}
-```
-
-`files` parameter is used to specify one or multiple css files to be included. 
-
-The file names use [root]/templates/active_template/css/ path by default and should be input without `.css` extension. 
-E.g. the code below will include [root]/templates/active_template/css/newstyle.css file:
-
-```smarty
-{ia_print_css files="newstyle"}
-```
-
-If you need to specify a custom path `_IA_URL_` prefix is used (`_IA_URL_` will be replaced with [root]).
-E.g. the code below will include [root]/packages/newpackage/templates/common/css/newstyle.css:
-
-```smarty
-{ia_print_css files="_IA_URL_packages/newpackage/templates/common/css/newstyle"}
 ```
