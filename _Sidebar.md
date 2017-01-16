@@ -18,6 +18,7 @@ Creating content
 &nbsp;&nbsp;&nbsp;[[{printImage}|Smarty-custom-functions#printimage]]  
 
 **[[Extensions|Extensions]]**
+&nbsp;&nbsp;&nbsp;[[Templates|Templates-structure]]
 
 **Tutorials**  
 [[Install plugin|Install-plugin]]  
