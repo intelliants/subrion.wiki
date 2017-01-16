@@ -86,7 +86,8 @@ Attributes description:
 * `height` parameter is used to specify a height of the printed image. *Omit this attribute if you want an image to have original size.*
 * `title` parameter is used to specify `title` and `alt` (if not set) attributes of the printed image.
 * `alt` parameter is used to specify `alt` attribute despite of `title` setting. May be ignored.
-* `type` - sets image source. Can be `full` (prints processed full image) or `source` (prints full non-processed image). Without this attribute, thumbnail image will be printed. 
+* `type` - sets image source. Can be `full` (prints processed full image) or `source` (prints full non-processed image). Without this attribute, thumbnail image will be printed.
+* `class` - add any class.
 
 If you want the function to print just an image's URL set pararmeter `url` to `true`:
 
