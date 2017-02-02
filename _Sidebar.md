@@ -16,6 +16,7 @@ Creating content
 &nbsp;&nbsp;&nbsp;[[{ia_print_js}|Smarty-custom-functions#ia_print_js]]  
 &nbsp;&nbsp;&nbsp;[[{ia_add_css}|Smarty-custom-functions#ia_add_css]]  
 &nbsp;&nbsp;&nbsp;[[{printImage}|Smarty-custom-functions#printimage]]  
+&nbsp;&nbsp;&nbsp;[[{ia_image}|Smarty-custom-functions#ia_image]]  
 
 **[[Extensions|Extensions]]**  
 &nbsp;&nbsp;&nbsp;[[Templates|Templates-structure]]
