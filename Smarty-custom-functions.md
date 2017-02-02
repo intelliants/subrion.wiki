@@ -277,7 +277,7 @@ Attributes description:
 If you want the function to print just an image's URL set parameter `url` to `true`:
 
 ```smarty
-<a href="{ia_image file=$imageh type='large' url=true title=$image_title}">Click to see the image</a>
+<a href="{ia_image file=$image type='large' url=true title=$image_title}">Click to see the image</a>
 ```
 
 Usually we use a combination of the same function to print a clickable picture's thumbnail. On click a full image is open:
