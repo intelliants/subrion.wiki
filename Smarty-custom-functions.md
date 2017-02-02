@@ -200,7 +200,7 @@ E.g. the code below will include [root]/packages/newpackage/templates/common/css
 {ia_print_css files="_IA_URL_packages/newpackage/templates/common/css/newstyle"}
 ```
 
-## {printImage}
+## {printImage} - (obsolete since 4.1, use ia_image instead)
 
 When any image is uploaded to Subrion CMS, the script creates 3 files:
 
