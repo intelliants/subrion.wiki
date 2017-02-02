@@ -1,10 +1,11 @@
 Here are some custom smarty functions that are used in the Subrion CMS smarty templates.
 
 * [`{ia_add_media}`](#ia_add_media) - add javascript and css files
-* [`{ia_add_js}`](#ia_add_js) - add javascript code
+* [`{ia_add_js}`](#ia_add_js) - add javascript code snippet
 * [`{ia_print_js}`](#ia_print_js) - add javascript file
-* [`{ia_print_css}`](#ia_print_css) -add css file
-* [`{printImage}`](#printimage) - insert image
+* [`{ia_print_css}`](#ia_print_css) - add css file
+* [`{printImage}`](#printimage) - insert image (obsolete since 4.1, use ia_image instead)
+* [`{ia_image}`](#ia_image) - generates image URL / img tag
 
 ## {ia_add_media}
 
@@ -244,5 +245,53 @@ To make it open a full image on click in a pop-up frame add `rel="ia_lightbox"` 
 ```smarty
 <a href="{printImage imgfile=$image_path type='full' url=true title=$image_title}" rel="ia_lightbox[{$image_title}]">
 	{printImage imgfile=$image_path title=$image_title}
+</a>
+```
+
+## {ia_image}
+
+When any image is uploaded to Subrion CMS, the script creates several files (3 by default):
+
+* Source image in **original** folder (original image)
+* Processed large image in **large** folder (dimensions are specified in field configuration for each item)
+* Processed thumbnail in **thumbnail** folder(dimensions are specified in field configuration for each item)
+
+and stores them in the **[root]/uploads/** folder (might be a user specific folder)
+
+To print these images use the following syntax:
+
+```smarty
+{ia_image file=$image width='180' height='180' title=$image_title type='large' class='img-circle'}
+```
+
+Attributes description:
+
+* `file` - array or string. If a file is located in [root]/uploads/icons/myimage.jpg the `file` should be without [root]/uploads/ as following: uploads/icons/myimage.jpg
+* `width` parameter is used to specify a width of the printed image. *Omit this attribute if you want an image to have original size.*
+* `height` parameter is used to specify a height of the printed image. *Omit this attribute if you want an image to have original size.*
+* `title` parameter is used to specify `title` and `alt` (if not set) attributes of the printed image.
+* `alt` parameter is used to specify `alt` attribute despite of `title` setting. May be ignored.
+* `type` - sets image source type. Can be `large` (prints processed full image) or `source` (prints full non-processed image). Without this attribute, thumbnail image will be printed.
+* `class` - add any class.
+
+If you want the function to print just an image's URL set parameter `url` to `true`:
+
+```smarty
+<a href="{ia_image file=$imageh type='large' url=true title=$image_title}">Click to see the image</a>
+```
+
+Usually we use a combination of the same function to print a clickable picture's thumbnail. On click a full image is open:
+ 
+```smarty
+<a href="{ia_image file=$image type='large' url=true title=$image_title}">
+	{ia_image file=$image alt=$image_title}
+</a>
+```
+
+To make it open a full image on click in a pop-up frame add `rel="ia_lightbox"` attribute to the `a` tag:
+
+```smarty
+<a href="{ia_image file=$image type='large' url=true title=$image_title}" rel="ia_lightbox[{$image_title}]">
+	{ia_image file=$image title=$image_title}
 </a>
 ```
