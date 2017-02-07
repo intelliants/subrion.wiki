@@ -1,7 +1,7 @@
 Welcome to the subrion wiki!
 
 **Quickstart**  
-Installation  
+[[Installation|Installation]]  
 Adding plugins  
 Changing front-end template  
 Creating content
