@@ -13,7 +13,7 @@ This installation manual was created to help you install Subrion CMS on your web
 * Make some pre-installation adjustments
 * Run installation script
 
-## Requirements¶
+## Requirements
 
 ### Server Requirements
 Subrion CMS requires your web server to meet the following minimum system requirements:
@@ -27,3 +27,68 @@ LAMP is a recommended server configuration. Read more about server requirements 
 
 ### Client requirements
 Subrion CMS has user-friendly web interface so software requirement is pretty simple - you just need a modern browser.
+
+## Installation via Softaculous
+We are proud to be confirmed as an official application for Softaculous Auto Install Tools. If your server supports Softaculous tools you can install the latest free version by one click. You can find our software among their applications. You only need to login to your cPanel and click Softaculous icon and follow the instructions. If you have any questions please contact us and we will install the script for you.
+
+## Download
+You can download the script from [Official Subrion Website](http://subrion.org/download/). The latest version can be downloaded using [this link](http://tools.subrion.org/get/latest.zip)
+
+Development version available here: https://github.com/intelliants/subrion/
+
+## Database Setup
+If you already have a database setup (i.e. the one your site already makes use of) and you don't want to setup the software into separate database you can skip this step and proceed to script upload. Otherwise, keep up reading to learn how to create a new database on your server.
+
+Basically, there is one of three ways to create a new database on your server:
+
+* via cPanel
+* via phpMyAdmin
+* via SSH
+
+If you are not sure what cPanel, phpMyAdmin, or SSH is, please contact your hosting company. They will give you at least one of those accounts. Below is the detailed description of each method described.
+
+### Method 1: cPanel
+Creating new database using cPanel (your hosting account control panel) is the easiest and the fastest way and is considered the default way. If you are not experienced in installing scripts, please stick to this method.
+
+1. Go to MySQL Databases section.
+2. Enter database name and click Add Db button. This will create new database.
+3. Enter username and password and click Add User button. This will create new user. Please remember these credentials since you will need them later when running installation script.
+4. Add newly created user to the newly created database with ALL privileges.
+
+### Method 2: phpMyAdmin
+phpMyAdmin is another way to create new database. But you must have enough correct permission to do that in phpMyAdmin.
+
+<ol>
+<li>Open phpMyAdmin in your browser. If you're not sure what the URL is, please contact your hosting company.</li>
+<li>Enter database name into Create new database field and click Create button. This will create new database.</li>
+<li><p>Select newly created database and go to SQL section. In the query text field enter this query:</p>
+<code>GRANT ALL PRIVILEGES ON database_name.* TO database_username@localhost IDENTIFIED BY 'password' WITH GRANT OPTION;</code>
+<p><b>IMPORTANT!</b> Don't forget to replace database_name, database_username, and password with actual database name, username, and password when running this query.</p>
+</li>
+<li>
+<p>Go to SQL section again and run this query:</p>
+<code>FLUSH PRIVILEGES;<code>
+</li>
+</ol>
+
+### Method 3: SSH
+The last alternative method is via your SSH account. This is the most sophisticated method.
+
+Connect to your server via SSH.
+Run the command below to enter MySQL environment:
+
+mysql -u username -p
+
+Replace username with actual database username. You will be prompted to enter password.
+Run the command below to create new database:
+CREATE DATABASE database_name;
+
+Replace database_name with actual database name.
+Run the command below to grant privileges to the user:
+GRANT ALL PRIVILEGES ON database_name.* TO database_username@localhost IDENTIFIED BY 'password' WITH GRANT OPTION;
+
+IMPORTANT! Don't forget to replace database_name, database_username, and password with actual database name, username, and password when running this query.
+Run the command below:
+FLUSH PRIVILEGES;
+
+By following the instructions of one of the methods above you should now have a new database created on your server.
