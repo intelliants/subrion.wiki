@@ -1,1 +1,26 @@
 Welcome to the subrion wiki!
+
+**Quickstart**  
+Installation  
+Adding plugins  
+Changing front-end template  
+Creating content
+
+**Development**  
+[[Coding Standards|Coding-Standards]]  
+[[Naming Conventions|Naming-Conventions]]  
+[[Debug mode|Debug-mode]]  
+[[Smarty custom functions|Smarty-custom-functions]]  
+&nbsp;&nbsp;&nbsp;[[{ia_add_media}|Smarty-custom-functions#ia_add_media]]  
+&nbsp;&nbsp;&nbsp;[[{ia_add_js}|Smarty-custom-functions#ia_add_js]]  
+&nbsp;&nbsp;&nbsp;[[{ia_print_js}|Smarty-custom-functions#ia_print_js]]  
+&nbsp;&nbsp;&nbsp;[[{ia_add_css}|Smarty-custom-functions#ia_add_css]]  
+&nbsp;&nbsp;&nbsp;[[{printImage}|Smarty-custom-functions#printimage]]  
+&nbsp;&nbsp;&nbsp;[[{ia_image}|Smarty-custom-functions#ia_image]]  
+
+**[[Extensions|Extensions]]**  
+&nbsp;&nbsp;&nbsp;[[Templates|Templates-structure]]
+
+**Tutorials**  
+[[Install plugin|Install-plugin]]  
+[[Install template|Install-template]]  
