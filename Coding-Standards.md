@@ -200,6 +200,10 @@ $sql = "SELECT `id`, `name` FROM `people` "
 
 ## Arrays
 
+PSR-2 (by PHP Framework Interoperability Group) does not mention short array syntax. So for PHP >= 5.4 the short array syntax seems to be the de-facto standard. Only use array(), if you want your script to run on PHP <5.4.
+
+Subrion 4.1+ supports PHP 5.4+
+
 ### Numerically Indexed Arrays
 
 * Negative numbers are not permitted as indices.
@@ -210,7 +214,7 @@ When declaring indexed arrays with the Array function, a trailing space must be 
 ```php
 <?php
 
-$sampleArray = array(1, 2, 3, 'Zend', 'Studio');
+$sampleArray = [1, 2, 3, 'Zend', 'Studio'];
 
 ?>
 ```
