@@ -39,19 +39,18 @@ domain.com/?debugger=subrion
 
 Don't forget to clear the config value once you've successfully completed debugging your website.
 
-## Debug function
+## Debug functions
 
 Subrion CMS offers several functions to debug your code. 
 
-**_v()** - only works when debug mode is enabled
+**_v()** - _only works when debug mode is enabled_
 ```php
 _v($var);
 ```
 
-**_vc()** - works with debug mode turned off. It can be used in production as it prints $var within HTML comments. So you can see the results in HTML source only and it doesn't affect your website look.
+**_vc()** - _works with debug mode turned off. It can be used in production as it prints $var within HTML comments. So you can see the results in HTML source only and it doesn't affect your website look._
 
 Please note that both these functions are available in Smarty. So you can debug your template variables the same way.
-
 ```smarty
 {_v($smartyVar)}
 ```
