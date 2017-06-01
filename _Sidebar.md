@@ -22,6 +22,6 @@ Creating content
 &nbsp;&nbsp;&nbsp;[[Templates|Templates-structure]]
 
 **Tutorials**  
-[[Package installation|Package-installation]]
+[[Package installation|Package-installation]]  
 [[Install plugin|Install-extension]]  
 [[Install template|Install-template]]  
