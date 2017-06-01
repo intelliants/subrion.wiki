@@ -1,5 +1,3 @@
-# Package Installation
-
 Package installation is very easy in Subrion 4.1. You need to download the premium package from subrion.org account area and unpack it. Once done, you need to upload package (using FTP or hosting control panel tools) folder to **modules/** folder of your subrion installation.
 
 Examples: _modules/autos/_ for auto classifieds software.
