@@ -1,8 +1,8 @@
-**This instructions covers plugins installation process in Subrion CMS 4.1**
+**This instructions covers plugin installation process in Subrion CMS 4.1**
 
 Starting from 3.0 version Subrion CMS has the *Remote Plugin Installation* feature.  It allows to install any available plugin in seconds.
 
-There are several steps you need to perform to install any plugin:
+There are several steps you need to perform to install any extension:
 
 1. Log into the Subrion Admin Dashboard
 2. go to Extensions -> Plugins
