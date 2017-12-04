@@ -53,8 +53,8 @@ templates/
 ### Plugin files structure
 
 ```
-plugins/
-  pluginname/
+modules/
+  modulename/
     docs/
       img/
         icon.png
@@ -69,7 +69,7 @@ plugins/
     install.xml
 ```
 
-Plugin structure depends on the functionality your plugin offer. Anyhow, it's recommended to follow the recommended structure. If you have any questions, please comment here.
+Plugin structure depends on the functionality your modules offer. Anyhow, it's recommended to follow the recommended structure. If you have any questions, please comment here.
 
 ## Extension release
 
