@@ -51,7 +51,7 @@ https://developers.facebook.com/apps
 * and enter Valid OAuth Redirect URLs. The format is https://yourdomain.com/hybrid/?hauth_done=Facebook  
 * Save Changes
 
-**IMPORTANT**: Facebook supports HTTPS ONLY, HTTP is not supported anymore.
+**IMPORTANT:** Facebook supports HTTPS ONLY, HTTP is not supported anymore.
 
 ![hybrid-auth-facebook-4](https://user-images.githubusercontent.com/7892851/39754254-6f2b70ac-52e3-11e8-955d-4e812d5590cc.png)
 
@@ -124,8 +124,8 @@ _Make sure you have removed trailing slashes `//`_
 
 ![hybrid-auth-twitter-5](https://user-images.githubusercontent.com/7892851/39811253-e5c821da-53a9-11e8-9641-13cf8fa775ba.png)
 
-* Copy your credentials and paste in /includes/hybridauth.inc.php like below:
-**IMPORTANT!** Make sure that `includeEmail` is set to `true`
+* Copy your credentials and paste in /includes/hybridauth.inc.php like below:  
+**IMPORTANT:** Make sure that `includeEmail` is set to `true`
 
 ![hybrid-auth-twitter-6](https://user-images.githubusercontent.com/7892851/39811254-e5eabcea-53a9-11e8-96d6-a0c785679724.png)
 
