@@ -97,3 +97,39 @@ _Make sure you have removed trailing slashes `//`_
 * Now users can sign up via their Facebook accounts  
 
 ![image](https://user-images.githubusercontent.com/7892851/39755436-a3215b5c-52e7-11e8-95ec-323255f54567.png)
+
+## Twitter
+
+* Go to https://apps.twitter.com
+* Click on Create New App
+
+![hybrid-auth-twitter-1](https://user-images.githubusercontent.com/7892851/39811248-e54295a6-53a9-11e8-8f92-5365a5258e80.png)
+
+* Fill the form like bellow
+* CallbackURL should be in format: yourdomain.com/hybrid/?hauth.done=Twitter
+
+![hybrid-auth-twitter-2](https://user-images.githubusercontent.com/7892851/39811250-e563e09e-53a9-11e8-8573-b1b9f0e59409.png)
+
+* Select Settings tab
+* and provide your policy & terms pages' URLs
+
+![hybrid-auth-twitter-3](https://user-images.githubusercontent.com/7892851/39811251-e5841e72-53a9-11e8-9a8c-2f49d46ae6fd.png)
+
+* After that your app can get email address of the user
+* Check the checkbox near "Request email adresses from users"
+
+![hybrid-auth-twitter-4](https://user-images.githubusercontent.com/7892851/39811252-e5a582ba-53a9-11e8-8612-d33f8eeaf4dd.png)
+
+* Go to Keys and Access Tokens tab
+
+![hybrid-auth-twitter-5](https://user-images.githubusercontent.com/7892851/39811253-e5c821da-53a9-11e8-9641-13cf8fa775ba.png)
+
+* Copy your credentials and paste in /includes/hybridauth.inc.php like below:
+**IMPORTANT!** Make sure that `includeEmail` is set to `true`
+
+![hybrid-auth-twitter-6](https://user-images.githubusercontent.com/7892851/39811254-e5eabcea-53a9-11e8-96d6-a0c785679724.png)
+
+_That's it. Your users now can login via their Twitter accounts_
+
+![hybrid-auth-twitter-7](https://user-images.githubusercontent.com/7892851/39811255-e60dcdd4-53a9-11e8-846b-16085b1d29e3.png)
+
