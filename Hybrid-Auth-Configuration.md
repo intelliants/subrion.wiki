@@ -90,7 +90,7 @@ _Don't forget to save changes_
 ![hybrid-auth-facebook-9](https://user-images.githubusercontent.com/7892851/39754262-6fdd0330-52e3-11e8-8f13-b28d4b394d8b.png)
 
 * Paste App credentials like below  
-_Make sure you have removed trailing slashes `//`_
+_Make sure you have removed leading slashes `//`_
 
 ![hybrid-auth-facebook-10](https://user-images.githubusercontent.com/7892851/39754263-700281c8-52e3-11e8-8f4d-e3b237011444.png)
 
