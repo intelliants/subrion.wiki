@@ -1,7 +1,19 @@
 ## Before you start
 You first need to enable Hybrid Auth option. To do so: go to admin panel -> System -> Members -> and switch on "Enable HybridAuth" option:  
 
-![hybrid-auth-google-5](http://static.intelliants.com/wiki/hybrid-auth/hybrid-auth-google-5.png)
+![hybrid-auth-google-5](http://static.intelliants.com/wiki/hybrid-auth/hybrid-auth-google-5.png)  
+
+Note about Return URLs
+---
+
+If you have a multilingual website you have to specify return URLs for all of your locales:  
+https://yourdomain.com/{locale}/hybrid/?hauth.done={providerName}  
+
+For example: For Google auth, English and Italian locales would be  
+https://yourdomain.com/en/hybrid/?hauth.done=Google  
+https://yourdomain.com/it/hybrid/?hauth.done=Google  
+etc.
+
 ## Google
 
 * Go to: https://console.developers.google.com  
@@ -13,7 +25,7 @@ You first need to enable Hybrid Auth option. To do so: go to admin panel -> Syst
 
 * Select Web Application Type  
 * and specify the return URL in the format: http://yourdomain.com/hybrid/?hauth.done=Google  
-or if you have HTTPS enabled, then: https://yourdomain.com/hybrid/?hauth.done=Google
+or if you have HTTPS enabled, then: https://yourdomain.com/hybrid/?hauth.done=Google  
 
 ![hybrid-auth-google-2](http://static.intelliants.com/wiki/hybrid-auth/hybrid-auth-google-2.png)
 
