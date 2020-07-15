@@ -25,3 +25,4 @@ Creating content
 [[Package installation|Package-installation]]  
 [[Install plugin|Install-extension]]  
 [[Install template|Install-template]]  
+[[Hybrid Auth Configuration|Hybrid-Auth-Configuration]]
